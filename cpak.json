@@ -4,7 +4,7 @@
   "name": "Inkscape",
   "description": "Create and edit vector graphics.",
   "version": "1.4.3",
-  "image": "ghcr.io/containerpak/inkscape@sha256:b654ab9801981f21e5d9eb87d24c2cac3eea6659f01ded4702db2b0288dcda37",
+  "image": "ghcr.io/containerpak/inkscape@sha256:8c0aa16356151160df92686cc23be38e91b8d786d7705899105133908726e8cd",
   "binaries": [
     "/usr/bin/inkscape"
   ],
